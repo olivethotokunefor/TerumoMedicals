@@ -1,0 +1,616 @@
+:root {
+  --green: #00796b;
+  --dark-green: #005b4f;
+  --bg-light: #f8fafc;
+  --text-dark: #1a1a1a;
+  --text-light: #4b5e6a;
+  --white: #ffffff;
+}
+
+.home {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+  background-color: var(--white);
+}
+
+.section {
+  padding: 80px 5%;
+  text-align: center;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.4));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: var(--white);
+  max-width: 600px;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.cta-button {
+  background: var(--white);
+  color: var(--green);
+  border: none;
+  padding: 16px 40px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background: var(--green);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.about {
+  background: #f7faf9;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 8%;
+  gap: 4rem;
+}
+
+.about .text {
+  flex: 1 1 450px;
+  text-align: left;
+}
+
+.about .text h2 {
+  color: #008d61;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.about .text p {
+  color: #4b5e6a;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+.about .image {
+  flex: 1 1 450px;
+  display: flex;
+  justify-content: center;
+}
+
+.about .image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 141, 97, 0.15);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.about .image img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 25px 60px rgba(0, 141, 97, 0.25);
+}
+
+.solutions {
+  background: #ffffff;
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.solutions h2 {
+  color: #008d61;
+  font-size: 2.4rem;
+  margin-bottom: 3rem;
+  font-weight: 700;
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.solution-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform-origin: center;
+}
+
+.solution-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 45px rgba(0, 141, 97, 0.25);
+}
+
+
+
+.solution-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+
+
+
+.solution-card h3 {
+  color: #008d61;
+  margin: 1.2rem 1.5rem 0.5rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.solution-card p {
+  color: #4b5e6a;
+  padding: 0 1.5rem 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .solutions-grid {
+    grid-template-columns: 1fr; 
+  }
+  
+  .solutions {
+    padding: 60px 5%;
+  }
+}
+.careers-section {
+  margin-top: 6rem;
+  font-family: 'Inter', sans-serif;
+  color: #1a1a1a;
+  background: #f8faf9;
+  padding-bottom: 80px;
+}
+
+.careers-header {
+  text-align: center;
+  padding-top: 80px;
+  margin-bottom: 2rem;
+}
+
+.careers-header h2 {
+  font-size: 2.8rem;
+  color: #008d61;
+  font-weight: 700;
+  position: relative;
+}
+
+.careers-header h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #008d61;
+  margin: 0.6rem auto 0;
+  border-radius: 3px;
+}
+
+.careers-hero {
+  width: 100%;
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  margin: 0 auto 3rem;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.divider {
+  width: 100%;
+  height: 18px;
+  background-color: #008d61;
+  margin: 3rem 0;
+}
+
+.careers-content {
+  padding: 0 8%;
+}
+
+.careers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.careers-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(0, 141, 97, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.careers-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 141, 97, 0.15);
+}
+
+.green-title {
+  color: #008d61;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.careers-card p {
+  color: #4b5e6a;
+  line-height: 1.8;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 1000px) {
+  .careers-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .careers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .careers-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .careers-hero {
+    height: 260px;
+  }
+}
+.careers-section {
+  margin-top: 6rem;
+  background: #f8faf9;
+  padding-bottom: 80px;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  color: #1a1a1a;
+}
+
+.careers-header {
+  padding-top: 80px;
+  margin-bottom: 2rem;
+}
+
+.careers-header h2 {
+  font-size: 2.8rem;
+  color: #008d61;
+  font-weight: 700;
+  position: relative;
+}
+
+.careers-header h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #008d61;
+  margin: 0.6rem auto 0;
+  border-radius: 3px;
+}
+
+.careers-image {
+  text-align: center;
+  margin: 0 auto 3rem;
+}
+
+.careers-image img {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.careers-image img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 15px 45px rgba(0, 141, 97, 0.15);
+}
+
+.divider {
+  width: 100%;
+  height: 18px;
+  background-color: #008d61;
+  margin: 3rem 0;
+}
+
+.careers-content {
+  padding: 0 8%;
+}
+
+.careers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.careers-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(0, 141, 97, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.careers-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 141, 97, 0.15);
+}
+
+.green-title {
+  color: #008d61;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.careers-card p {
+  color: #4b5e6a;
+  line-height: 1.8;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 1000px) {
+  .careers-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .careers-image img {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 700px) {
+  .careers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .careers-header h2 {
+    font-size: 2.2rem;
+  }
+}
+
+
+.mission {
+  position: relative;
+  background: linear-gradient(
+      rgba(247, 250, 249, 0.95),
+      rgba(247, 250, 249, 0.95)
+    ),
+    url("https://www.terumomedical.com/content/dam/terumo-www/global-shared/career-images/Advancing-Healthcare-Slider.jpg")
+      center/cover no-repeat;
+  text-align: center;
+  padding: 120px 8%;
+}
+
+.mission::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(247, 250, 249, 0.85);
+}
+
+.mission .content {
+  position: relative;
+  z-index: 2;
+}
+
+.mission h2 {
+  color: #008d61;
+  font-size: 2.4rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.mission p {
+  color: #4b5e6a;
+  max-width: 750px;
+  margin: 0 auto 3rem;
+  font-size: 1.15rem;
+  line-height: 1.9;
+}
+
+.mission img {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 20px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.mission img:hover {
+  transform: scale(1.03);
+}
+
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.visible {
+  animation: slideUpFade 0.9s ease forwards;
+}
+
+
+.global-impact {
+  position: relative;
+  color: #ffffff;
+  background: linear-gradient(
+      rgba(0, 141, 97, 0.9),
+      rgba(0, 141, 97, 0.9)
+    ),
+    url("https://www.terumomedical.com/content/dam/terumo-www/global-shared/terumo-tmc/en-us/terumo-images/TMC-Homepage-Banner-Products-Select.jpg")
+      center/cover no-repeat;
+  padding: 120px 10%;
+  text-align: center;
+}
+
+.global-impact h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.global-impact p {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: #f0fdf7;
+}
+
+.global-impact h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #ffffff;
+  margin: 1rem auto 0;
+  border-radius: 2px;
+  opacity: 0.7;
+}
+
+.mission {
+  background: #f5faf8;
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.mission h2 {
+  font-size: 2.3rem;
+  color: #008d61;
+  margin-bottom: 1.5rem;
+}
+
+.mission p {
+  max-width: 750px;
+  margin: 0 auto 3rem;
+  font-size: 1.1rem;
+  color: #4b5e6a;
+  line-height: 1.8;
+}
+
+.mission img {
+  width: 100%;
+  max-width: 850px;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.mission img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 18px 45px rgba(0, 141, 97, 0.2);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section.visible {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@media (max-width: 900px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .cta-button {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+
+  .section {
+    padding: 60px 5%;
+  }
+
+  .solutions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 0.9rem;
+  }
+}

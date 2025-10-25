@@ -1,0 +1,159 @@
+.footer {
+  background: #006f4e;
+  color: #e9f7f2;
+  padding: 4rem 8% 2rem;
+  font-family: "Open Sans", sans-serif;
+}
+
+.footer-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+
+.footer-brand {
+  flex: 1 1 320px;
+}
+
+.footer-logo {
+  width: 400px;
+  margin-bottom: 1rem;
+}
+
+.footer-brand p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #d6f5ea;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.4rem;
+}
+
+.footer-links a {
+  color: #cfeee2;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.footer-contact p {
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
+  color: #d6f5ea;
+}
+
+.footer-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 1.5rem 0;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: center;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.4rem;
+}
+
+.social-links a {
+  color: #ffffff;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #c9ffe0;
+  transform: translateY(-3px);
+}
+
+.footer-bottom p {
+  font-size: 0.85rem;
+  color: #cfeee2;
+}
+
+@media (max-width: 900px) {
+  .footer {
+    padding: 3rem 1.5rem 1.5rem;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .footer-brand {
+    max-width: 300px;
+  }
+
+  .footer-links h4,
+  .footer-contact h4 {
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .footer-links a {
+    font-size: 0.95rem;
+  }
+
+  .footer-contact p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .footer-divider {
+    margin: 1.5rem auto;
+    width: 80%;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+    gap: 1.2rem;
+    font-size: 1.6rem;
+  }
+  .footer-logo {
+    width: 300px;
+  }
+}
